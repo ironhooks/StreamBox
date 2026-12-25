@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'com.streambox.player'
+    compileSdk 34
+    defaultConfig { applicationId 'com.streambox.player'; minSdk 21; targetSdk 34; versionCode 1; versionName '1.0' }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_17; targetCompatibility JavaVersion.VERSION_17 }
+}
+dependencies {
+    def m = '1.4.1'
+    implementation "androidx.media3:media3-exoplayer:$m"
+    implementation "androidx.media3:media3-exoplayer-hls:$m"
+    implementation "androidx.media3:media3-exoplayer-dash:$m"
+    implementation "androidx.media3:media3-exoplayer-rtsp:$m"
+    implementation "androidx.media3:media3-ui:$m"
+}
